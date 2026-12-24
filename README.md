@@ -3,7 +3,7 @@
 Compare Azure regions, redundancy, and monthly cost in one place — and
 understand the trade-offs before you deploy.
 
-[Live demo](https://taiwoayodeji.github.io/Cloudlens-Azure-Explorer/) · [Portfolio case study](https://taiwoayodeji.github.io/)
+[Live demo](https://deji-taiwo.github.io/Cloudlens-Azure-Explorer/) · [Portfolio case study](https://deji-taiwo.github.io/)
 
 ## Problem
 Teams choosing Azure regions and SKUs can't see cost, latency, and
@@ -33,4 +33,4 @@ right-sizing → team sharing + Bicep export.
 ## Run locally
 Open the demo, or serve the folder with any static server.
 
-Built by Ayodeji Taiwo — Product Owner & Product Manager | Design-Led.
+Built by Deji Taiwo — Product Owner & Product Manager | Design-Led.
