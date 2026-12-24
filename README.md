@@ -33,4 +33,4 @@ right-sizing → team sharing + Bicep export.
 ## Run locally
 Open the demo, or serve the folder with any static server.
 
-Built by Deji Taiwo — Product Owner & Product Manager | Design-Led.
+Built by Deji Taiwo — Product Designer & Design-Led Product Manager.
