@@ -3,7 +3,7 @@
 Compare Azure regions, redundancy, and monthly cost in one place — and
 understand the trade-offs before you deploy.
 
-[Live demo](https://muse.ai/s/cloudlens-wxq6xhxwxaw50xky/jUzSmfjpfwY8MxSBZH4xl9ZPIZVblaz3zTESEvLMEP4) · [Portfolio case study](https://muse.ai/s/portfolio-website-xpxx6xhxxnqxdbzxl/9QwUp22UAIGxINuoy-nEdXB322obtsU27erAl9Q9TOc)
+[Live demo](https://taiwoayodeji.github.io/Cloudlens-Azure-Explorer/) · [Portfolio case study](https://muse.ai/s/portfolio-website-xpxx6xhxxnqxdbzxl/9QwUp22UAIGxINuoy-nEdXB322obtsU27erAl9Q9TOc)
 
 ## Problem
 Teams choosing Azure regions and SKUs can't see cost, latency, and
